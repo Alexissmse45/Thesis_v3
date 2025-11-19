@@ -1,9 +1,0 @@
-__pycache__/
-*.pyc
-venv/
-.env
-media/
-static/
-*.pth
-*.pt
-.DS_Store
